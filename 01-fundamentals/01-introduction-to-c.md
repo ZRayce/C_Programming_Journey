@@ -45,7 +45,7 @@ Open `code/lesson-01/hello_world.c`:
 
 int main(void)
 {
-    printf("Hello, World!\\n");
+    printf("Hello, World!\n");
     return 0;
 }
 ```
@@ -56,7 +56,7 @@ int main(void)
 | `int main(void)` | Defines the `main` function, where execution of a hosted C program begins. |
 | `{` and `}` | Mark the beginning and end of the function body. |
 | `printf(...)` | Writes formatted output to standard output. |
-| `"Hello, World!\\n"` | String literal; `\\n` moves output to a new line. |
+| `"Hello, World!\n"` | String literal; `\n` moves output to a new line. |
 | `;` | Ends this expression statement. |
 | `return 0;` | Returns zero from `main`, conventionally indicating success. |
 
@@ -110,9 +110,9 @@ Open `multiple_messages.c`. It uses several `printf` calls:
 
 int main(void)
 {
-    printf("My C programming journey\\n");
-    printf("One line at a time.\\n");
-    printf("One concept at a time.\\n");
+    printf("My C programming journey\n");
+    printf("One line at a time.\n");
+    printf("One concept at a time.\n");
     return 0;
 }
 ```
@@ -189,7 +189,7 @@ Answer in your own words:
 3. Why do these examples include `stdio.h`?
 4. What is the role of `main`?
 5. What does `printf` do?
-6. What does `\\n` represent inside a string?
+6. What does `\n` represent inside a string?
 7. Why does a missing semicolon cause a compilation problem?
 8. What does returning zero from `main` conventionally communicate?
 
